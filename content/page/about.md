@@ -4,33 +4,42 @@ subtitle: 22 + years of Experience (Hands-on coding)
 comments: false
 ---
 
-### ● Privacy ● AdTech ● FinTech ● E-Commerce
+### ● Agentic AI ● Privacy ● AdTech ● FinTech ● E-Commerce
 
+**Building intelligent systems. Architecting scalable platforms. Turning ideas into production-ready technology.**
 
-Engineering leader with 22+ years of experience building systems from scratch across AdTech, FinTech, E-commerce, and Privacy domains. Set up multiple engineering organizations from the ground up, including hiring, defining architecture, establishing development processes, and driving execution from zero to production scale.
+I am an engineering and technology leader with 22+ years of hands-on experience architecting and building complex technology platforms across Privacy, AdTech, FinTech, and E-commerce.
 
+My recent focus has been on Agentic **AI and enterprise AI platforms**, designing systems that go beyond traditional LLM integrations. I have built LLM-powered applications using fine-tuned models, ReAct-based agents, MCP integrations, multi-agent workflows, and sandboxed execution environments to automate complex business processes.
 
-#### ● Enterprise Architecture ● Technology Direction ● Execution & Delivery
-
-As a distinguished engineering leader, I bring a unique combination of technology, product management, people management, and entrepreneurial acumen. My extensive expertise encompasses backend and frontend development, databases, testing, big data, networking, cloud infrastructure, DevOps, and security architecture. This diverse skill set empowers me to strategically plan and execute initiatives with remarkable efficiency. With over a decade of executive experience, I am adept at identifying, evaluating, and securing consensus for cutting-edge technologies and enterprise systems that streamline business processes and drive strategic success.
-
+I enjoy working at the intersection of architecture, AI, and product engineering, transforming emerging technologies into scalable, secure, and practical business solutions.
 
 
 ### Core Expertise:
 
-- Led end-to-end design and delivery of distributed, multi-tenant platforms and high-performance systems. Executed large-scale migrations across stacks and cloud platforms with zero downtime, improving performance and reducing cost.
-- Translated ambiguous business problems into clear technical strategies by defining requirements, making key architectural decisions, aligning teams, and driving delivery through structured, iterative execution.
-- Built and scaled engineering teams, established development workflows, introduced DevOps practices, and set up repeatable delivery processes across startups and growth-stage companies.
-- Drove organization-wide AI adoption by embedding LLM capabilities into product and engineering workflows; designed and operationalized model fine-tuning, agentic architectures, and human-in-the-loop systems.
-- Established processes to integrate AI into the development lifecycle, including adoption of coding agents (e.g., ClaudeCode) with guidelines, review workflows, and guardrails to accelerate delivery and improve consistency.
+- **Agentic AI & LLM Engineering:** Designing ReAct-based agents, multi-agent systems, tool orchestration, MCP integrations, memory, skills, and autonomous workflows.
+- **Enterprise AI Architecture:** Building model-agnostic AI platforms with Claude, Gemini, and OpenAI, including LLM fine-tuning, sandboxed execution, observability, and cost governance.
+- **Enterprise & Distributed Architecture:** Designing high-performance, multi-tenant, event-driven, and distributed systems built for scale and reliability.
+- **Technology Strategy & Transformation:** Driving architecture modernization, cloud migrations, infrastructure optimization, and technology adoption.
+- **Engineering Leadership:** Building engineering organizations from the ground up, scaling teams, establishing development practices, and driving execution from concept to production.
+- **AI-driven Engineering:** Introducing coding agents such as Claude Code into engineering workflows with guidelines, review processes, and guardrails to improve developer productivity.
 
-### Notable Achievements:
+### Agentic AI & Recent Work
 
-- **Revenue:-** Supported by technology to scale revenue of ugaoo.com from 120k USD to 12M USD per year. With tech stack migration improved the loan disbursal capacity from 600K USD to 12M USD a year for gromor. Similarly, for cARscan supported revenue scale from 30K USD to 3M USD per year, and for Privado from 100K USD to 4M USD per year
-- **Autoscalable Java AdServer:-** Built a multi-tenant AdServer from scratch in Java, serving 400 RPS on a cloud VPS (2GB RAM, 2 VCPUs) with an average response time of 80-200ms. Achieved this with a team of 8 within a year, incorporating load testing and performance optimizations.
-- **Scale and Performance Optimisation:-** Improved the load handling capacity from 100 simultaneous users to 2000 users for ugaoo.com, along with page speed optimization. Using async processing stabilized the setup for cARscan and increased load handling capacity from 10 RPS to 250 RPS. Worked on multiple performance optimizations and memory optimizations to make static code analysis work for very big code bases of different customers. .
-- **Technology Stack Migration:-** Led the migration of Gromor's tech stack from PHP to Java/GWT in 6 months, training the existing team and ensuring no business interruptions during the incremental migration. Similarly, for cARscan, migrated their Python stack to Java and Angular in 8 months.
-- **Infra Cost Optimization:-** Reduced infrastructure costs by code optimization, devops, alerting, distributed architecture, autoscaling, ECS cluster with Fargate, easy dev setup with Docker, using CDN, using ARM processors, right-sizing, & auto shutdown of unused instances. Improved infra cost by 30% for Gromor, by 60% for cARscan, by 20% for YuktaMedia, and by 25% for Privado
+My work in AI spans the complete journey from model experimentation to production-oriented agentic platforms:
 
+- Fine-tuned Llama 3 models for source-code intelligence, identifying sensitive data, data subjects, and third-party integrations.
+- Architected ReAct-based AI agents to automate privacy workflows such as ROPA generation, assessments, and privacy reviews.
+- Built an extensible agent architecture with MCP, business API integrations, reusable skills, planning, memory, and multi-agent collaboration.
+- Implemented scalable AI execution infrastructure using Celery, Redis, and server-sent events, with sandboxed execution through AWS Code Interpreter for large documents and repository analysis.
+- Established multi-model orchestration, AI Gateway-based cost attribution, monitoring, usage controls, and governance for enterprise AI workloads.
+
+### Architecture & Engineering Highlights
+
+- Architected and scaled platforms from scratch across multiple business domains.
+- Built a multi-tenant Java AdServer capable of handling 400 requests per second on a 2-vCPU, 2-GB instance.
+- Led large-scale technology migrations with zero business disruption.
+- Improved platform performance and infrastructure efficiency, achieving cost reductions of up to 60%.
+- Scaled engineering organizations, including growing a team from 10 to 45 engineers.
 
 Download complete resume - [click here](https://drive.google.com/file/d/1G0kFUjbphniTTbe56v3gvQMiOfp2kTeN/view?usp=drive_link)
