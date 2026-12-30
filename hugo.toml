@@ -35,6 +35,8 @@ theme = "beautifulhugo"
   socialShare = true
   delayDisqus = true
   showRelatedPosts = true
+  # The site loads its own fonts in layouts/_partials/head_custom.html.
+  webFonts = false
 #  cusdisID = "XXX" # Get your App id from cusdis.com
 #  hideAuthor = true
 #  gcse = "012345678901234567890:abcdefghijk" # Get your code from google.com/cse. Make sure to go to "Look and Feel" and change Layout to "Full Width" and Theme to "Classic"
@@ -51,6 +53,23 @@ theme = "beautifulhugo"
 #[[Params.bigimg]]
 #  src = "img/hexagon.jpg"
 #  desc = "Hexagon"
+
+# Profile hero at the top of the home page (layouts/_partials/profile-hero.html).
+[Params.profile]
+  eyebrow = "Engineering leader & Agentic AI architect"
+  firstName = "Pandurang"
+  lastName = "Patil"
+  bio = "22+ years of hands-on engineering across Privacy, AdTech, FinTech and E-commerce. These days I build agentic AI platforms and the distributed systems underneath them, and I write down what I learn here."
+  photo = "img/pandurang-cutout.png"   # in assets/, transparent background
+  photoNote = "that's me!"
+  socials = ["linkedin", "github", "twitter", "youtube", "medium"]
+  [[Params.profile.buttons]]
+    label = "About me"
+    url = "page/about/"
+  [[Params.profile.buttons]]
+    label = "Résumé"
+    url = "https://drive.google.com/file/d/1G0kFUjbphniTTbe56v3gvQMiOfp2kTeN/view?usp=drive_link"
+    external = true
 
 [Params.author]
   # Set only your "username" for default hosts and full URLs otherwise (e.g., "https://MyGitLab.org/username")

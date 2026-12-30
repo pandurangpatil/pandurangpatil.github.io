@@ -1,0 +1,87 @@
+{{- /* Profile hero for the home page. Text comes from [Params.profile] in hugo.toml. */ -}}
+{{- $p := site.Params.profile -}}
+{{- $data := partial "func/data.html" . -}}
+<header class="header-section hero">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-10 offset-md-1">
+        <div class="hero-grid">
+          <div class="hero-text">
+            {{ with $p.eyebrow }}<p class="eyebrow"><span class="prompt" aria-hidden="true">&gt;_</span>{{ . }}</p>{{ end }}
+            <h1 class="hero-name">{{ $p.firstName }}<br>{{ $p.lastName }}<span class="hero-dot" aria-hidden="true">.</span></h1>
+            {{ with $p.bio }}<p class="hero-bio">{{ . | markdownify }}</p>{{ end }}
+
+            <div class="hero-actions">
+              {{ range $i, $b := $p.buttons }}
+                <a class="pill{{ if gt $i 0 }} pill-outline{{ end }}"
+                   href="{{ if $b.external }}{{ $b.url }}{{ else }}{{ $b.url | relLangURL }}{{ end }}"
+                   {{ if $b.external }}target="_blank" rel="noopener noreferrer"{{ end }}>
+                  {{ $b.label }}
+                  <svg class="pill-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              {{ end }}
+            </div>
+
+            {{ with $p.socials }}
+            <ul class="hero-social">
+              {{ range . }}
+                {{ $id := . }}
+                {{ range where $data.beautifulhugo.social.social_icons "id" $id }}
+                  {{ $social := . }}
+                  {{ with index site.Params.author $id }}
+                    {{- $v := . -}}
+                    {{- if and (eq $id "linkedin") (not (findRE "/" $v)) }}{{ $v = printf "in/%s" $v }}{{ end -}}
+                    {{- $href := cond (or (hasPrefix $v "http://") (hasPrefix $v "https://")) $v (printf $social.url $v) -}}
+                    <li><a href="{{ $href }}" title="{{ $social.title }}" aria-label="{{ $social.title }}" rel="noopener noreferrer me" target="_blank"><i class="{{ $social.icon }}" aria-hidden="true"></i></a></li>
+                  {{ end }}
+                {{ end }}
+              {{ end }}
+            </ul>
+            {{ end }}
+          </div>
+
+          <figure class="hero-portrait">
+            {{- /* Burst doodle, top left */ -}}
+            <svg class="doodle doodle-burst" viewBox="0 0 80 80" aria-hidden="true">
+              <path d="M44 8c2 8 3 15 3 22" /><path d="M14 22c8 4 14 9 19 15" /><path d="M6 52c7-1 13 0 19 2" />
+            </svg>
+            {{- /* Sparkles, top right */ -}}
+            <svg class="doodle doodle-sparkle" viewBox="0 0 100 100" aria-hidden="true">
+              <path d="M40 4c3 20 10 29 30 32-20 3-27 12-30 32-3-20-10-29-30-32 20-3 27-12 30-32Z"/>
+              <path d="M80 54c1.6 10 5 14 14 16-9 2-12.4 6-14 16-1.6-10-5-14-14-16 9-2 12.4-6 14-16Z"/>
+            </svg>
+
+            {{- /* Orange sun disc with a halftone screen and a little grain */ -}}
+            <svg class="sun" viewBox="0 0 480 480" aria-hidden="true">
+              <defs>
+                <pattern id="sun-dots" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+                  <circle cx="3.5" cy="3.5" r="1.6" class="sun-dot"/>
+                </pattern>
+                <filter id="sun-grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0"/></filter>
+                <clipPath id="sun-clip"><circle cx="240" cy="240" r="238"/></clipPath>
+              </defs>
+              <g clip-path="url(#sun-clip)">
+                <rect width="480" height="480" class="sun-fill"/>
+                <rect width="480" height="480" fill="url(#sun-dots)" opacity=".22"/>
+                <rect width="480" height="480" filter="url(#sun-grain)" opacity=".35" style="mix-blend-mode:overlay"/>
+              </g>
+            </svg>
+
+            {{ with resources.Get $p.photo }}
+              {{ $w := .Process "webp q88" }}
+              <img class="portrait" src="{{ $w.RelPermalink }}" width="{{ $w.Width }}" height="{{ $w.Height }}"
+                   alt="Portrait of {{ $p.firstName }} {{ $p.lastName }}" fetchpriority="high" />
+            {{ end }}
+
+            {{ with $p.photoNote }}
+            <figcaption class="hero-note" aria-hidden="true">
+              <svg viewBox="0 0 60 30"><path d="M56 22C44 26 26 26 10 10M10 10l1 9M10 10l9 0"/></svg>
+              <span>{{ . }}</span>
+            </figcaption>
+            {{ end }}
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
