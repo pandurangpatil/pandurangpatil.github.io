@@ -1,0 +1,33 @@
+{{- /* 404 page in the same style as the profile hero. */ -}}
+{{ define "header" }}<!-- The page heading is part of main. -->{{ end }}
+{{ define "main" }}
+  <div role="main" class="container error-page">
+    <div class="row">
+      <div class="col-md-10 offset-md-1">
+        <div class="hero-grid error-grid">
+          <div class="hero-text">
+            <p class="eyebrow"><span class="prompt" aria-hidden="true">&gt;_</span>Error 404</p>
+            <h1 class="hero-name error-title">Page not<br>found<span class="hero-dot" aria-hidden="true">.</span></h1>
+            <p class="hero-bio">The page you were looking for has moved, or never existed. The latest writing is a good place to start again.</p>
+            <div class="hero-actions">
+              <a class="pill" href="{{ "" | relLangURL }}">
+                Back to home
+                <svg class="pill-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="pill pill-outline" href="{{ "tags/" | relLangURL }}">Browse tags</a>
+            </div>
+          </div>
+
+          <div class="error-art" aria-hidden="true">
+            <svg class="doodle doodle-sparkle" viewBox="0 0 100 100">
+              <path d="M40 4c3 20 10 29 30 32-20 3-27 12-30 32-3-20-10-29-30-32 20-3 27-12 30-32Z"/>
+              <path d="M80 54c1.6 10 5 14 14 16-9 2-12.4 6-14 16-1.6-10-5-14-14-16 9-2 12.4-6 14-16Z"/>
+            </svg>
+            {{ partial "sun.html" . }}
+            <span class="error-code">404</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+{{ end }}

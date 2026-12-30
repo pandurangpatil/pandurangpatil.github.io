@@ -5,12 +5,13 @@ title = "Pandurang Patil"
 theme = "beautifulhugo"
 # Or when using theme as hugo module
 # theme = "github.com/halogenica/beautifulhugo"
-pygmentsStyle = "trac"
-pygmentsUseClasses = true
-pygmentsCodeFences = true
-pygmentsCodefencesGuessSyntax = true
-#pygmentsUseClassic = true
-#pygmentOptions = "linenos=inline"
+
+# Replaces the old pygments* keys (removed in Hugo / beautifulhugo v5).
+# Highlighting in the browser is done by Highlight.js (Params.useHLJS below).
+[markup.highlight]
+  noClasses = false
+  guessSyntax = true
+  style = "trac"
 
 [Services]
   [Services.Disqus]
@@ -20,7 +21,7 @@ pygmentsCodefencesGuessSyntax = true
 
 [Params]
 #  homeTitle = "Beautiful Hugo Theme" # Set a different text for the header on the home page
-  subtitle = "● Coding ● Web (HTML) ● Distributed Systems ● Static Code Analysis"
+  subtitle = "● Agentic AI ● LLM Platforms ● Distributed Systems ● Static Code Analysis"
   mainSections = ["post","posts"]
   logo = "img/pandurang.png" # Expecting square dimensions
   favicon = "img/favicon.ico"
@@ -34,6 +35,8 @@ pygmentsCodefencesGuessSyntax = true
   socialShare = true
   delayDisqus = true
   showRelatedPosts = true
+  # The site loads its own fonts in layouts/_partials/head_custom.html.
+  webFonts = false
 #  cusdisID = "XXX" # Get your App id from cusdis.com
 #  hideAuthor = true
 #  gcse = "012345678901234567890:abcdefghijk" # Get your code from google.com/cse. Make sure to go to "Look and Feel" and change Layout to "Full Width" and Theme to "Classic"
@@ -51,6 +54,23 @@ pygmentsCodefencesGuessSyntax = true
 #  src = "img/hexagon.jpg"
 #  desc = "Hexagon"
 
+# Profile hero at the top of the home page (layouts/_partials/profile-hero.html).
+[Params.profile]
+  eyebrow = "Chief Architect · LLM & Agentic AI"
+  firstName = "Pandurang"
+  lastName = "Patil"
+  bio = "22+ years of hands-on engineering. These days I take LLMs from experiments to production: fine-tuned models, ReAct agents connected through MCP, and the platform that keeps them fast, safe and affordable. I write down what I learn here."
+  photo = "img/pandurang-cutout.png"   # in assets/, transparent background
+  photoNote = "that's me!"
+  socials = ["linkedin", "github", "twitter", "youtube", "medium"]
+  [[Params.profile.buttons]]
+    label = "About me"
+    url = "page/about/"
+  [[Params.profile.buttons]]
+    label = "Résumé"
+    url = "https://drive.google.com/file/d/1G0kFUjbphniTTbe56v3gvQMiOfp2kTeN/view?usp=drive_link"
+    external = true
+
 [Params.author]
   # Set only your "username" for default hosts and full URLs otherwise (e.g., "https://MyGitLab.org/username")
   name = "Pandurang Patil"
@@ -61,6 +81,10 @@ pygmentsCodefencesGuessSyntax = true
   stackoverflow = "users/1132288/pandurang-patil"
   youtube = "https://www.youtube.com/@pandurangpatil" # or channel/channelname
   medium = "pandurangpatil"
+
+# Only tags are used; leaving out categories drops the empty /categories/ page.
+[taxonomies]
+  tag = "tags"
 
 [[menu.main]]
     name = "Blog"

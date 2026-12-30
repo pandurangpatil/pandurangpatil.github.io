@@ -1,0 +1,45 @@
+{{- /* Home page: profile hero on the first page, then the post list.
+       Same structure as the theme's list.html, with its own header. */ -}}
+{{ define "header" }}
+  {{ $pag := partial "func/paginate.html" . }}
+  {{ if eq $pag.PageNumber 1 }}
+    {{ partial "profile-hero.html" . }}
+  {{ else }}
+    <header class="header-section">
+      <div class="intro-header no-img">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-10 offset-md-1">
+              <div class="page-heading">
+                <h1>Writing</h1>
+                <span class="page-subheading">Page {{ $pag.PageNumber }} of {{ $pag.TotalPages }}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+  {{ end }}
+{{ end }}
+
+{{ define "main" }}
+  {{ $pag := partial "func/paginate.html" . }}
+  <div class="container" role="main">
+    <div class="row">
+      <div class="col-md-10 offset-md-1">
+        {{ if eq $pag.PageNumber 1 }}
+          <div class="section-head" id="writing">
+            <p class="eyebrow"><span class="prompt" aria-hidden="true">&gt;_</span>Latest writing</p>
+            {{ with .Content }}<div class="content-section">{{ . }}</div>{{ end }}
+          </div>
+        {{ end }}
+        <div class="posts-list">
+          {{ range $pag.Pages }}
+            {{ partial "post_preview.html" . }}
+          {{ end }}
+        </div>
+        {{ partial "paginator.html" . }}
+      </div>
+    </div>
+  </div>
+{{ end }}
