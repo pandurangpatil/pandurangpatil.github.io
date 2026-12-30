@@ -5,12 +5,13 @@ title = "Pandurang Patil"
 theme = "beautifulhugo"
 # Or when using theme as hugo module
 # theme = "github.com/halogenica/beautifulhugo"
-pygmentsStyle = "trac"
-pygmentsUseClasses = true
-pygmentsCodeFences = true
-pygmentsCodefencesGuessSyntax = true
-#pygmentsUseClassic = true
-#pygmentOptions = "linenos=inline"
+
+# Replaces the old pygments* keys (removed in Hugo / beautifulhugo v5).
+# Highlighting in the browser is done by Highlight.js (Params.useHLJS below).
+[markup.highlight]
+  noClasses = false
+  guessSyntax = true
+  style = "trac"
 
 [Services]
   [Services.Disqus]
