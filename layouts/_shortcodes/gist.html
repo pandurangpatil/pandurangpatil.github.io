@@ -1,0 +1,9 @@
+{{- /*
+  Embed a GitHub gist (replacement for Hugo's removed built-in gist shortcode).
+  Usage: {{< gist USER GIST_ID >}} or {{< gist USER GIST_ID FILENAME >}}
+*/ -}}
+{{- $user := .Get 0 -}}
+{{- $id := .Get 1 -}}
+{{- $file := .Get 2 -}}
+<script src="https://gist.github.com/{{ $user }}/{{ $id }}.js{{ with $file }}?file={{ . | urlquery }}{{ end }}"></script>
+<noscript><a href="https://gist.github.com/{{ $user }}/{{ $id }}">View gist on GitHub</a></noscript>
