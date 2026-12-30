@@ -6,7 +6,7 @@ author = "Pandurang Patil"
 tags = [ "html", "third-party-cookie", "digital-advertising", "digital-marketing", "ppc-marketing"]
 +++
 
-![](../images/2022-04-01-how-browser-renders-the-website-1.png)
+![](/post/images/2022-04-01-how-browser-renders-the-website-1.png)
 
 **Let’s briefly understand when you open the browser and type in the web address like [http://www.ugaoo.com.](http://www.medium.com.) What all things happen behind the scene roughly, before you start seeing the website page being rendered in your browser.**
 

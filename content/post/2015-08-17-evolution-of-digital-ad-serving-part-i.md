@@ -8,7 +8,7 @@ tags = [ "programmatic", "advertising", "ssp"]
 
 In the early days when there were no AdServers to show dynamic ads, publishers used to embed ads statically along with their content. So to display a new ad in a given slot, the publisher has to change their content every time to embed the new ad. Moreover, every user will see the same ad at a given instant of time.
 
-![](../images/2015-08-17-evolution-of-digital-ad-serving-part-i-1.png)
+![](/post/images/2015-08-17-evolution-of-digital-ad-serving-part-i-1.png)
 
 Picture — 1
 
@@ -16,7 +16,7 @@ With the growing trend to utilize digital space for advertising, it becomes more
 
 To integrate with AdServer in place of direct static ads, the publisher now uses Ad-Tag provided by AdServer. This Ad-Tag fetches ads from AdServer dynamically in real-time.
 
-![](../images/2015-08-17-evolution-of-digital-ad-serving-part-i-2.png)
+![](/post/images/2015-08-17-evolution-of-digital-ad-serving-part-i-2.png)
 
 Picture — 2.
 
@@ -24,7 +24,7 @@ With the introduction of AdServer in the market, publishers were dynamically abl
 
 You might have heard of Guaranteed Inventory and Remnant Inventory, let's understand what is it. The ads that are displayed as a result of direct Advertiser campaigns on the Publisher’s website are called Guaranteed inventory. The ads that are displayed after the Guaranteed inventory has consumed their ad slots through the third-party Ad Networks are called Remnant Inventory
 
-![](../images/2015-08-17-evolution-of-digital-ad-serving-part-i-3.png)
+![](/post/images/2015-08-17-evolution-of-digital-ad-serving-part-i-3.png)
 
 Picture — 3.
 
@@ -32,12 +32,12 @@ With the presence of multiple Ad Networks in this space, publishers have differe
 
 What if this process of manual work is automated? This new automated system will process the historical and current data of revenue generated through different Ad Networks and dynamically decide which Ad Network will get an opportunity to serve the first ad or subsequent ads. This system is nothing but SSP (Supply Side Platform) like PubMatic, Rubicon Project, and Ad Meld. SSP acts as a Revenue optimizer for Publishers by dynamically predicting which Ad Network will pay more for a given ad request. To integrate with SSP, the publisher registers with the SSP and then they will provide an Ad-Tag for a given Ad Slot. Publishers configure this Ad-Tag as pass back Ad-Tag in their Publisher Ad Server in place of Ad Network ad tag. SSP gets an opportunity in the event Publisher Ad Server doesn’t have any direct ads to serve. SSP will select an Ad Network that will pay more as per their prediction, and hence lift the publisher’s revenue.
 
-![](../images/2015-08-17-evolution-of-digital-ad-serving-part-i-4.png)
+![](/post/images/2015-08-17-evolution-of-digital-ad-serving-part-i-4.png)
 
 Picture — 4
 
 Now the revenue optimization problem of the Publisher becomes the problem statement for the SSP and they started exploring more ways through which the revenue of publishers can be lifted. Meanwhile, RTB (Real Time Bidding) in Digital Advertising was taking traction in Ad Exchanges (Will talk about Ad Exchange in a separate article). SSPs also introduced the RTB feature in their platform which in turn started providing additional revenue lifts to the publishers.
 
-![](../images/2015-08-17-evolution-of-digital-ad-serving-part-i-5.png)
+![](/post/images/2015-08-17-evolution-of-digital-ad-serving-part-i-5.png)
 
 *Originally published at [blog.agnie.net](http://blog.agnie.net/post/evolution-of-digital-ad-serving-part-i).*

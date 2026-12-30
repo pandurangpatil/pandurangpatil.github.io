@@ -25,7 +25,7 @@ and setup eclipse WebProject for the same.
 -   Install required maven plugins refer (http://pandurang-patil.blogspot.com/2011/08/setup-eclipse-project-from-maven.html) just refer `Install maven eclipse plug-in` section.
 -   Once you are done with installing all the required plugins. Click on `Window=>Preferences`. Eclipse Preferences window will appear.
 
-[![](../images/thumbnails/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-sec.jpg)](../images/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-sec.jpg)
+[![](/post/images/thumbnails/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-sec.jpg)](/post/images/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-sec.jpg)
 
   
 
@@ -43,7 +43,7 @@ and setup eclipse WebProject for the same.
     few more steps.
 -   Right click on imported project and select "Properties".
 
-[![](../images/thumbnails/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-third.jpg)](../images/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-third.jpg)
+[![](/post/images/thumbnails/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-third.jpg)](/post/images/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-third.jpg)
 
   
 
@@ -51,7 +51,7 @@ and setup eclipse WebProject for the same.
     check "Use Google Web Toolkit" check box and select the GWT sdk
     version.
 
-[![](../images/thumbnails/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-forth.jpg)](../images/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-forth.jpg)
+[![](/post/images/thumbnails/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-forth.jpg)](/post/images/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-forth.jpg)
 
   
 
@@ -66,14 +66,14 @@ and setup eclipse WebProject for the same.
 -   Right click on project and select "Run as"=&gt;"Web Application" it
     will run the application with embedded tomcat.
 
-[![](../images/thumbnails/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-fifth.jpg)](../images/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-fifth.jpg)
+[![](/post/images/thumbnails/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-fifth.jpg)](/post/images/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-fifth.jpg)
 
   
 
 -   You will see application running on "Development Mode" panel right
     click on url select "Open With" and add browser. 
 
-[![](../images/thumbnails/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-sixth.jpg)](../images/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-sixth.jpg)
+[![](/post/images/thumbnails/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-sixth.jpg)](/post/images/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-sixth.jpg)
 
   
 
@@ -83,7 +83,7 @@ and setup eclipse WebProject for the same.
     it will ask you to install GWT Plugin. Install that plugin and hit
     the url once again.
 
-[![](../images/thumbnails/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-seven.jpg)](../images/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-seven.jpg)
+[![](/post/images/thumbnails/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-seven.jpg)](/post/images/2011-08-23-create-maven-gwt-project-and-setup-eclipse-project-seven.jpg)
 
 -   You will see above sample application opened in your selected
     browser.
