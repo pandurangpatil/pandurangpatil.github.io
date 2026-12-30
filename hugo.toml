@@ -82,6 +82,10 @@ theme = "beautifulhugo"
   youtube = "https://www.youtube.com/@pandurangpatil" # or channel/channelname
   medium = "pandurangpatil"
 
+# Only tags are used; leaving out categories drops the empty /categories/ page.
+[taxonomies]
+  tag = "tags"
+
 [[menu.main]]
     name = "Blog"
     url = ""
