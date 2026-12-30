@@ -1,0 +1,140 @@
+{{- /* About page (content/page/about.md, layout: about).
+       Structured sections come from front matter; the markdown body is the narrative. */ -}}
+{{ define "header" }}
+<header class="header-section about-hero">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-10 offset-md-1">
+        <p class="eyebrow"><span class="prompt" aria-hidden="true">&gt;_</span>{{ .Title }}</p>
+        <h1 class="about-title">{{ .Params.headline | default .Title }}<span class="hero-dot" aria-hidden="true">.</span></h1>
+        {{ with .Params.lead }}<p class="about-lead">{{ . }}</p>{{ end }}
+        {{ with .Params.buttons }}
+        <div class="hero-actions">
+          {{ range $i, $b := . }}
+            <a class="pill{{ if gt $i 0 }} pill-outline{{ end }}" href="{{ $b.url }}" target="_blank" rel="noopener noreferrer">
+              {{ $b.label }}
+              <svg class="pill-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          {{ end }}
+        </div>
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</header>
+{{ end }}
+
+{{ define "main" }}
+<div class="container about" role="main">
+  <div class="row">
+    <div class="col-md-10 offset-md-1">
+
+      {{ with .Params.stats }}
+      <dl class="about-stats">
+        {{ range . }}
+        <div class="about-stat">
+          <dt>{{ .label }}</dt>
+          <dd>{{ .value }}</dd>
+        </div>
+        {{ end }}
+      </dl>
+      {{ end }}
+
+      {{ range .Params.capabilities }}
+      <section class="about-section" id="{{ .id }}" aria-labelledby="{{ .id }}-heading">
+        <p class="eyebrow"><span class="prompt" aria-hidden="true">&gt;_</span>{{ .eyebrow }}</p>
+        <h2 id="{{ .id }}-heading" class="about-h2">{{ .title }}</h2>
+        {{ with .intro }}<p class="about-intro">{{ . }}</p>{{ end }}
+        <ol class="ai-grid">
+          {{ range $i, $it := .items }}
+          <li class="ai-card">
+            <span class="ai-num">{{ printf "%02d" (add $i 1) }}</span>
+            <h3>{{ $it.title }}</h3>
+            <p>{{ $it.text }}</p>
+          </li>
+          {{ end }}
+        </ol>
+        {{ with .stack }}
+        <div class="about-stack">
+          <p class="about-stack-label">Stack</p>
+          <ul class="chips">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+        </div>
+        {{ end }}
+      </section>
+      {{ end }}
+
+      {{ with .Params.outcomes }}
+      <section class="about-section" aria-labelledby="outcomes-heading">
+        <p class="eyebrow"><span class="prompt" aria-hidden="true">&gt;_</span>Track record</p>
+        <h2 id="outcomes-heading" class="about-h2">Technology that moved the business</h2>
+        <ul class="outcomes">
+          {{ range . }}
+          <li class="outcome">
+            <span class="outcome-label">{{ .label }}</span>
+            <span class="outcome-value">{{ .value }}</span>
+            <span class="outcome-text">{{ .text }}</span>
+          </li>
+          {{ end }}
+        </ul>
+      </section>
+      {{ end }}
+
+      {{ with .Content }}
+      <section class="about-section" aria-labelledby="leadership-heading">
+        <p class="eyebrow"><span class="prompt" aria-hidden="true">&gt;_</span>Engineering leadership</p>
+        <h2 id="leadership-heading" class="about-h2">Beyond the models</h2>
+        <div class="blog-post about-prose">{{ . }}</div>
+      </section>
+      {{ end }}
+
+      {{ with .Params.experience }}
+      <section class="about-section" aria-labelledby="experience-heading">
+        <p class="eyebrow"><span class="prompt" aria-hidden="true">&gt;_</span>Experience</p>
+        <h2 id="experience-heading" class="about-h2">Where I've built</h2>
+        <ol class="timeline">
+          {{ range $i, $e := . }}
+          <li class="timeline-item{{ if eq $i 0 }} is-current{{ end }}">
+            <span class="timeline-years">{{ $e.years }}</span>
+            <div class="timeline-body">
+              <h3>{{ $e.role }} <span class="timeline-company">· {{ $e.company }}</span></h3>
+              {{ with $e.text }}<p>{{ . }}</p>{{ end }}
+              {{ with $e.points }}
+              <ul class="timeline-points">
+                {{ range . }}<li>{{ . }}</li>{{ end }}
+              </ul>
+              {{ end }}
+            </div>
+          </li>
+          {{ end }}
+        </ol>
+      </section>
+      {{ end }}
+
+      {{ with .Params.opensource }}
+      <section class="about-section about-section-tight" aria-labelledby="oss-heading">
+        <p class="eyebrow"><span class="prompt" aria-hidden="true">&gt;_</span>Open source</p>
+        <h2 id="oss-heading" class="visually-hidden">Open source</h2>
+        <ul class="chips chips-links">
+          {{ range . }}<li><a href="{{ .url }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> {{ .name }}</a></li>{{ end }}
+        </ul>
+      </section>
+      {{ end }}
+
+      {{ with .Params.buttons }}
+      <div class="about-cta">
+        <p class="about-cta-text">Want the full story?</p>
+        <div class="hero-actions">
+          {{ range $i, $b := . }}
+            <a class="pill{{ if gt $i 0 }} pill-outline{{ end }}" href="{{ $b.url }}" target="_blank" rel="noopener noreferrer">
+              {{ $b.label }}
+              <svg class="pill-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          {{ end }}
+        </div>
+      </div>
+      {{ end }}
+
+    </div>
+  </div>
+</div>
+{{ end }}

@@ -21,7 +21,7 @@ theme = "beautifulhugo"
 
 [Params]
 #  homeTitle = "Beautiful Hugo Theme" # Set a different text for the header on the home page
-  subtitle = "● Coding ● Web (HTML) ● Distributed Systems ● Static Code Analysis"
+  subtitle = "● Agentic AI ● LLM Platforms ● Distributed Systems ● Static Code Analysis"
   mainSections = ["post","posts"]
   logo = "img/pandurang.png" # Expecting square dimensions
   favicon = "img/favicon.ico"
@@ -56,10 +56,10 @@ theme = "beautifulhugo"
 
 # Profile hero at the top of the home page (layouts/_partials/profile-hero.html).
 [Params.profile]
-  eyebrow = "Engineering leader & Agentic AI architect"
+  eyebrow = "Chief Architect · LLM & Agentic AI"
   firstName = "Pandurang"
   lastName = "Patil"
-  bio = "22+ years of hands-on engineering across Privacy, AdTech, FinTech and E-commerce. These days I build agentic AI platforms and the distributed systems underneath them, and I write down what I learn here."
+  bio = "22+ years of hands-on engineering. These days I take LLMs from experiments to production: fine-tuned models, ReAct agents connected through MCP, and the platform that keeps them fast, safe and affordable. I write down what I learn here."
   photo = "img/pandurang-cutout.png"   # in assets/, transparent background
   photoNote = "that's me!"
   socials = ["linkedin", "github", "twitter", "youtube", "medium"]
